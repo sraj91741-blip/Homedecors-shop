@@ -631,7 +631,107 @@ img {
     .category-card img {
         height: 155px;
     }
+/* NAVBAR */
+.homelux-nav {
+    background: #222;
+    padding: 15px 0;
+    z-index: 999;
+}
 
+.homelux-nav .navbar-brand {
+    font-size: 27px;
+    font-weight: 800;
+    color: #c49a6c;
+    letter-spacing: 2px;
+}
+
+.homelux-nav .nav-link {
+    color: #fff !important;
+    font-size: 16px;
+    padding: 10px 18px !important;
+    transition: 0.3s;
+}
+
+.homelux-nav .nav-link:hover {
+    color: #c49a6c !important;
+}
+
+.homelux-nav .navbar-toggler {
+    border: 1px solid #c49a6c;
+    padding: 7px 10px;
+}
+
+.homelux-nav .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* FOOTER */
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 50px 0 20px;
+    width: 100%;
+}
+
+.footer h4,
+.footer h5 {
+    color: #c49a6c;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #c49a6c;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #555;
+    margin-top: 30px;
+    padding-top: 18px;
+    text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 991px) {
+    .homelux-nav .navbar-collapse {
+        background: #222;
+        padding: 15px;
+        margin-top: 12px;
+    }
+
+    .homelux-nav .nav-link {
+        padding: 12px !important;
+        border-bottom: 1px solid #444;
+    }
+
+    .footer {
+        text-align: center;
+        padding: 35px 15px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .homelux-nav .navbar-brand {
+        font-size: 22px;
+    }
+
+    .footer h4 {
+        font-size: 21px;
+    }
+}
     .newsletter-form button {
         padding: 10px;
         font-size: 13px;
